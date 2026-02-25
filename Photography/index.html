@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GlobalLens | Photography Around The World</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:1rem 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h2{
+    letter-spacing:2px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:2rem;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff9800;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:2rem;
+}
+
+.hero h1{
+    font-size:clamp(2.5rem,6vw,4rem);
+}
+
+.hero p{
+    margin-top:1rem;
+    font-size:1.2rem;
+    color:#ddd;
+}
+
+/* GALLERY */
+.gallery{
+    column-count:3;
+    column-gap:15px;
+    padding:5rem 5%;
+}
+
+.gallery img{
+    width:100%;
+    margin-bottom:15px;
+    border-radius:10px;
+    transition:0.4s;
+    cursor:pointer;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+    opacity:0.9;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:2rem;
+    background:#000;
+    color:#aaa;
+}
+
+/* RESPONSIVE */
+@media(max-width:1000px){
+    .gallery{
+        column-count:2;
+    }
+}
+
+@media(max-width:600px){
+    nav ul{
+        display:none;
+    }
+    .gallery{
+        column-count:1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>📸 GlobalLens</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Explore</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h1>Capturing The World</h1>
+        <p>Explore breathtaking photography from every corner of the globe.</p>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Mountains">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Ocean">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" alt="Forest">
+<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e" alt="Desert">
+<img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d" alt="City">
+<img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429" alt="Waterfall">
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" alt="Nature">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Lake">
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" alt="Night Sky">
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+© Made by Neel Singh🌍
+</footer>
+
+</body>
+</html>

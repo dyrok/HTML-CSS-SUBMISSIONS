@@ -1,0 +1,182 @@
+:root{
+--green:#22c55e;
+--dark:#0f172a;
+--light:#f9fafb;
+--gray:#64748b;
+--radius:18px;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Outfit',sans-serif;
+}
+
+body{
+background:var(--light);
+color:var(--dark);
+line-height:1.6;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:0 20px;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:white;
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+padding:20px 0;
+}
+
+.nav-flex{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.brand{
+color:var(--green);
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:var(--dark);
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:var(--green);
+}
+
+/* HERO */
+
+.hero{
+padding:80px 0;
+}
+
+.hero-wrapper{
+display:grid;
+grid-template-columns:1fr 1fr;
+align-items:center;
+gap:60px;
+}
+
+.hero-text h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero-text p{
+color:var(--gray);
+margin-bottom:30px;
+}
+
+.hero-image img{
+width:100%;
+border-radius:var(--radius);
+box-shadow:0 20px 40px rgba(0,0,0,.1);
+}
+
+.btn-main{
+background:var(--green);
+color:white;
+padding:14px 30px;
+border-radius:var(--radius);
+text-decoration:none;
+display:inline-block;
+transition:.3s;
+}
+
+.btn-main:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(34,197,94,.3);
+}
+
+/* CARE SECTION */
+
+.care-section{
+padding:80px 0;
+background:white;
+text-align:center;
+}
+
+.section-heading{
+font-size:34px;
+margin-bottom:50px;
+}
+
+.care-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.care-box{
+background:var(--light);
+padding:40px;
+border-radius:var(--radius);
+transition:.3s;
+}
+
+.care-box:hover{
+background:var(--green);
+color:white;
+transform:translateY(-8px);
+}
+
+/* TESTIMONIAL */
+
+.testimonial{
+background:var(--green);
+color:white;
+padding:80px 0;
+text-align:center;
+}
+
+.quote{
+max-width:700px;
+margin:20px auto;
+font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+background:var(--dark);
+color:#cbd5e1;
+padding:50px 0;
+text-align:center;
+}
+
+.made{
+margin-top:10px;
+color:#94a3b8;
+font-size:14px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+.hero-wrapper{
+grid-template-columns:1fr;
+}
+.hero-text h1{
+font-size:36px;
+}
+nav ul{
+display:none;
+}
+}
